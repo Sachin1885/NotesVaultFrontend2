@@ -2,12 +2,18 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
+// import { useContext } from 'react';
 import reportWebVitals from './reportWebVitals';
+import UserState from './context/user/UserState';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
+// const user =useContext(userContext);
 root.render(
+  
   <React.StrictMode>
+    <UserState>
     <App />
+    </UserState>
   </React.StrictMode>
 );
 
